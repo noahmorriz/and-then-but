@@ -1,0 +1,12 @@
+{
+  "name": "noahmorriz",
+  "description": "Skills for creative work.",
+  "owner": { "name": "noahmorriz", "url": "https://github.com/noahmorriz" },
+  "plugins": [
+    {
+      "name": "and-then-but",
+      "source": "./",
+      "description": "Gives stories, videos and campaigns a real plot: every scene, section or message leads to the next with \"but\" or \"therefore\", never \"and then\"."
+    }
+  ]
+}

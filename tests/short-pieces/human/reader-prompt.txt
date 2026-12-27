@@ -1,0 +1,276 @@
+Below are ten pairs of short pieces, X and Y. Each pair was written for the same brief. Read them as an ordinary busy person would: once, at normal speed. For scripts, ads and edit plans, picture the video. No web pages are needed.
+
+For each pair answer four separate questions. Judge each question on its own; the answers may point in different directions. Always choose X or Y.
+1. FOLLOW: which is easier to follow in one go, with nothing you have to reread or work out?
+2. OPENING: which one's first two lines (or first two shots) leave you with a clearer question you want answered?
+3. PAYOFF: which one gives you a clearer, fuller answer or result by the end?
+4. EFFORT: which one feels more like the writer is trying to be clever?
+
+Reply with exactly one line per pair, nothing else, like this:
+t01: FOLLOW X | OPENING Y | PAYOFF X | EFFORT Y | the one line or moment that most weakens X (max 12 words) | the same for Y (max 12 words)
+
+##### t01 (50-second launch video for an app that answers "where is my order?" messages for small online shops)
+--- X
+Harbor: 50-second launch video
+Scene 1 (0:00–0:08)
+See: A dark bedroom. A phone lights up on the nightstand at 2:14 a.m.: "Where is my order?" It buzzes again. Another customer, same question.
+Voice: "It's 2 a.m., and your customers want to know where their orders are."
+Scene 2 (0:08–0:20)
+See: A chat fills the screen: "¿Dónde está mi pedido?" The tracking number lights up. A reply appears: "Llega mañana." The shop owner sleeps on.
+Voice: "Harbor answers for you. It reads the tracking number and replies in the customer's language, at any hour."
+Scene 3 (0:20–0:33)
+See: Another chat. On a map, the parcel's dot stops moving. No reply goes out. In the morning, the owner opens the chat and finds a note: "Stuck at customs for six days."
+Voice: "If a parcel is stuck, Harbor doesn't reply. It hands the chat to a person and says why."
+Scene 4 (0:33–0:41)
+See: One line of code is pasted into a shop's site. The Shopify and WooCommerce logos appear.
+Voice: "Setup is one line of code. It works with Shopify and WooCommerce."
+Scene 5 (0:41–0:50)
+See: Night again. The phone stays dark. The owner sleeps.
+Voice: "Harbor, for small online shops. Try it free for 14 days."
+On screen: Harbor. $29 a month. 14 days free.
+--- Y
+HARBOR: 50 seconds
+1. 0:00–0:06
+See: Dark bedroom, 3 a.m. A phone lights up. A shop owner squints, types a reply, lies back down.
+Screen: "Where is my order?"
+2. 0:06–0:12
+See: It lights up again. She stares at the message, then switches on the lamp.
+Screen: "¿Dónde está mi pedido?"
+3. 0:12–0:21
+See: Laptop on her knees. She pastes one line of code into her shop.
+Voice: Harbor answers "where is my order?" for small online shops. Setup is one line of code, on Shopify or WooCommerce.
+4. 0:21–0:29
+See: She reaches for the phone. The answer is already there.
+Screen: "Tu pedido llega el jueves." (Your order arrives Thursday.)
+Voice: It reads the tracking number and replies in your customer's language, at any hour.
+5. 0:29–0:35
+See: She sleeps. Replies go out, chat after chat. One chat gets nothing.
+Screen: "Where is my order?"
+Voice: Silence.
+6. 0:35–0:44
+See: Morning. That chat is waiting for her, with a note. She starts typing.
+Screen: "Parcel stuck at customs. Over to you."
+Voice: When a parcel is stuck, Harbor doesn't reply. It hands the chat to a person and says why.
+7. 0:44–0:50
+See: 3 a.m. The phone lights up. She sleeps on.
+Screen: Harbor. $29 a month. 14 days free.
+
+##### t02 (narration, first 75 seconds of a YouTube documentary about the warship Vasa)
+--- X
+Stockholm, the tenth of August, 1628. A crowd has gathered to watch a new warship set sail.
+She's called Vasa, and she was built for the king, Gustav II Adolf. She carries sixty-four cannons on two gun decks, and hundreds of carved figures.
+She travels about thirteen hundred metres. Then she sinks.
+Around thirty people die. There is an inquiry. And when it's over, nobody is punished.
+Vasa lies on the seabed for more than three hundred years. In 1961, she is raised, almost whole. Today she's a museum. You can go and see nearly all of her. What you can't see is who was to blame.
+For that, you have to go back to before she sailed.
+Thirty men are standing on her deck. They've been told to run, all together, from one side to the other, and back again. It's a test.
+She rolls so badly that the test is stopped.
+An admiral has been watching. He has now seen what thirty men can do to this ship, just by running.
+But the king is away at war, and he wants her finished.
+On the tenth of August the crowd gathers, the sails go up, and nobody stops the ship.
+--- Y
+Thirty men are running across the deck of a warship. They reach one side, turn, and run back to the other. It's a test, to see how steady she is.
+She rolls so badly that the test is stopped.
+An admiral is watching. He has seen exactly what this ship does. And she sails anyway.
+Her name is Vasa. She was built for the Swedish king, Gustav II Adolf, who is away at war and wants her finished. She carries sixty-four cannons on two gun decks, and hundreds of carved figures.
+On the tenth of August, 1628, a crowd gathers in Stockholm to see her off. She sails about thirteen hundred metres. Then, in front of all those people, she sinks. Around thirty of those on board die.
+There is an inquiry. Nobody is punished.
+Vasa lies underwater for more than three centuries. Then, in 1961, she is raised, almost whole. Today she is a museum, and you can go and stand in front of her yourself.
+So we still have the ship. What's harder to explain is how she was ever allowed to leave, when thirty men had already shown what was wrong with her.
+
+##### t03 (short story about a piano tuner who comes to a house where nobody plays)
+--- X
+"Nobody plays it," Mrs. Pell said, clearing photographs off the lid. "I should tell you that now."
+Ruddock had driven over an hour. He struck the A above middle C against his fork, then tried the octaves, then the fifths, all the way up.
+"Who did this last?"
+"A man from Harwell. In October."
+"Well, it's perfect. You don't need me."
+He wouldn't charge for that. He was closing the piano when he saw the pencil marks inside the lid, where tuners sign their work. October, Harwell. August, somebody else. Above those, one set of initials, R.P., ran back thirty-one years, and every date had Sun. beside it.
+"Your husband kept it up. He must have played."
+"Ray? Not a note." She was still holding the photographs. "He tuned other people's all week, and on Sundays he did ours. I'd be in the kitchen with the door open." She looked at his case. "The Harwell man only took ten minutes, too."
+Ruddock took off his coat. He fitted the lever to the first pin and turned it until the A sagged. He did the next one, and the next, until the chord he tried made them both wince.
+"Dreadful," he said. "That'll be the whole afternoon."
+Mrs. Pell set the photographs down on a chair. She went through to the kitchen, and she left the door open.
+--- Y
+Every October, Mr. Havel tuned the piano at the Lindqvist house, and every October he found it exactly as he had left it, only a little flat.
+There was never sheet music on the stand. The bench had no dent in it. Once, as a test, he had left a paperclip on middle C, and a year later he lifted it off again.
+"Do you play?" he had asked Mrs. Lindqvist the first time.
+"No," she said. "Nobody does."
+This year she brought him coffee and, instead of leaving, sat down on the stairs. He struck the fork against his knee and began. A above middle C, then the octaves, each string pulled up out of its slouch. The fifths wavered, slowed, went still. It took ninety minutes. She did not look at her phone.
+When he finished, he did what he always did and ran through a few bars of something, a slow waltz, to check his work. Then he reached for his coat.
+"My husband used to call you," she said. "After he died, I found your number on the calendar. I thought, well, someone should be expected."
+Havel looked at the keys, then at the bench, which was wide enough for two.
+"There's one note I'm not sure of," he said, and it wasn't true. "Would you press it for me, while I listen?"
+She came down the stairs, wiping her hands on her skirt.
+"Which one?" she said.
+
+##### t04 (30-second ad for Hush, a heavy curtain that blocks street noise)
+--- X
+Hush, 30 seconds
+1. (0–5s)
+See: 2 a.m., a bedroom above a busy street. A woman gets up to shut the window. It's already shut.
+Hear: Bus brakes. A horn. A motorbike.
+2. (5–10s)
+See: Next evening. She lifts her thin curtain off its rail and hangs a heavy one there.
+Hear: Traffic, just as loud. Voice: "Same rail. No drilling."
+3. (10–16s)
+See: She draws it closed and gets into bed.
+Hear: The traffic drops. Voice: "Hush cuts street noise by about half."
+4. (16–23s)
+See: Dark. Her eyes open.
+Hear: A horn, softer, still there. Voice: "Is half enough? Take 60 nights to find out. If it isn't, return pickup is free."
+5. (23–30s)
+See: Morning. She's fast asleep until the alarm. She opens the curtain, winces, closes it again. Text: Hush. Six colours. 60 nights to try.
+Hear: Alarm. The street at full volume. Then half.
+--- Y
+Hush: 30-second video ad
+Shot 1 (0:00–0:06)
+See: Night. A city bedroom above a busy street. Headlights sweep the ceiling. A woman lies wide awake.
+Hear: A bus brakes. A horn. A motorbike. All at full volume.
+Shot 2 (0:06–0:12)
+See: She takes down her thin curtain and hangs Hush on the same rail.
+Hear: Traffic, still loud. Voiceover: "Hush hangs on the rail you already have. No drilling."
+Shot 3 (0:12–0:18)
+See: She pulls it closed. The heavy folds swing, then settle.
+Hear: As the curtain closes, the traffic drops to half. Voiceover: "And cuts street noise by about half."
+Shot 4 (0:18–0:22)
+See: The same window in six quick cuts, a new colour each time.
+Hear: A soft swish on every cut. Voiceover: "Pick from six colours."
+Shot 5 (0:22–0:30)
+See: Night again. She's asleep. Headlights slide along the curtain's edge. On screen: "Hush. 60 nights to try it."
+Hear: The same bus, half as loud. Voiceover: "Try it for 60 nights. Return pickup is free."
+
+##### t05 (email from a restaurant booking app about a new deposit feature)
+--- X
+Subject: No-shows fell from 12 in 100 bookings to 4
+Hello,
+In our test with 40 restaurants, no-shows fell from 12 in every 100 bookings to 4.
+What changed? Guests were asked for a small deposit when they booked. Now you can ask for one too, right in Tablemate.
+You may not love the idea of asking a regular for money before they've sat down, least of all on a quiet Tuesday. That's your call. Deposits are off by default, and nothing changes for your guests until you turn them on.
+We suggest starting with Friday and Saturday, when a table held for nobody hurts most. Leave the other days as they are, and watch what happens to your no-shows.
+Go to Settings, Bookings and turn deposits on for Friday and Saturday. The next guest who books a weekend table will be asked for one.
+The Tablemate team
+--- Y
+Subject: Fewer no-shows: you can now ask guests for a deposit
+Hello,
+You can now ask guests for a small deposit when they book through Tablemate. Guests who have paid something up front have a good reason to turn up.
+We tested this with 40 restaurants. Before deposits, 12 in every 100 bookings were no-shows. With deposits, it was 4 in 100. For every 100 bookings, that is eight more that turn up.
+Deposits are off by default, so nothing changes for you or your guests unless you turn them on.
+We suggest starting with Friday and Saturday, when an empty table is likely to cost you most. You can then see how your guests respond before deciding about the rest of the week.
+To set this up, open Tablemate, go to Settings, then Bookings, and turn on deposits for Friday and Saturday.
+Thank you,
+The Tablemate team
+
+##### t06 (edit plan for a 45-second video about a father's bicycle repair shop)
+--- X
+| Time | Clip | Text on screen | Cut and sound |
+| 0:00–0:03 | 12. Photo, 1987 | 1987 | Silent |
+| 0:03–0:07 | 1. Shutter going up | Today | Frame it to match the photo; the rattle breaks the silence |
+| 0:07–0:11 | 7. Order page on phone | A new bike is one tap away. | Hard cut, rattle stops dead |
+| 0:11–0:17 | 8. Empty shop, clock | none | Ticking only; let it feel too long |
+| 0:17–0:22 | 4. Boy on stool | none | Ticking continues |
+| 0:22–0:26 | 5. Bent wheel | none | Ticking stops |
+| 0:26–0:34 | 2. Hands truing a wheel | none | Match the wheel's position; spokes and tools only |
+| 0:34–0:38 | 9. Boy riding away | none | Cut from wheel to wheel; music starts here |
+| 0:38–0:41 | 6. Father laughing | none | Music continues |
+| 0:41–0:45 | 11. Light off | Open tomorrow. | Music ends on the switch; text appears on the black |
+Left out
+- 3, keys and bells: a lovely shot, but it would stall the story anywhere you put it.
+- 10, price list: in three seconds, nobody can tell whether the prices went up or down.
+Check: use the last line only if it's true. If not, end on black with the shop's name.
+--- Y
+| Time | Clip | Length | Text on screen |
+| 0:00 | 1. Shutter going up | 4s | |
+| 0:04 | 12. Shop photo | 3s | 1987 |
+| 0:07 | 5. Bent wheel | 3s | |
+| 0:10 | 4. Boy on the stool | 5s | |
+| 0:15 | 7. Order page on phone | 3s | You could buy a new one. |
+| 0:18 | 2. Hands truing the wheel | 9s | Or you could ask my father. |
+| 0:27 | 6. Father laughing | 3s | |
+| 0:30 | 9. Boy riding away | 6s | |
+| 0:36 | 8. Empty shop, clock | 4s | |
+| 0:40 | 11. Light off | 5s | Open tomorrow. |
+Text: Bring up "Or you could ask my father" one second into clip 2 and clear it by the fourth, so the last five seconds are only his hands. "Open tomorrow" appears on the black after the light goes out. If the shop is closing for good, end on the black with no text.
+Sound: Use the shop's own sound if you have it: shutter, spokes, the clock, the light switch. Drop everything to silence under the phone.
+Left out: Clips 3 and 10. Both are good shots, but the video follows one wheel through one day, and they pause it. If you want one back, put the price list after the laugh for 3 seconds and trim clip 2 to 6.
+
+##### t07 (LinkedIn post by a founder)
+--- X
+In March, our biggest customer left. They were 31 percent of our revenue.
+I run a 9-person company that makes scheduling software for vets. There is no hiding a hole that size in a team of nine.
+I asked them why.
+They said our software was fine. Nobody on their team ever opened it, that was all. They used a whiteboard.
+You can fix a bug. You can build a missing feature. There is no support ticket for "it's fine, we just never open it."
+So I drove there and watched for a day.
+The receptionist's hands were always wet or holding an animal.
+Our software really was fine, for someone with two dry, free hands. I watched all day and never saw that person.
+We built a version you talk to.
+In September, they came back.
+--- Y
+In March, our biggest customer left. They were 31 percent of our revenue.
+I run a 9-person company that makes scheduling software for vets. When a customer that size goes, everyone feels it.
+I asked them why. They said our software was fine, but nobody on their team ever opened it. They used a whiteboard.
+There's no bug to fix in an answer like that, so I drove there and watched for a day.
+The receptionist's hands were always wet or holding an animal. We had built software for someone with two dry, free hands, and the person at that front desk almost never had them.
+So we built a version you talk to.
+They came back in September.
+"Nobody opens it" told me what was happening. A day at the front desk told me why. If a customer says your product is fine and leaves anyway, go and watch them work.
+
+##### t08 (first minute of a nurse's talk to 300 hospital managers)
+--- X
+You've worked all night. You get home, you close the curtains, you fall asleep. And then the phone rings. It's the hospital. Your shift tomorrow has changed.
+I'm a nurse. At our hospital, that's how we found out: by phone, and often in the middle of our sleep.
+We did have a plan. It was made four weeks ahead. But on average, one in five shifts changed in the last forty-eight hours. One in five. We were getting about sixty last-minute calls a month.
+Then we put the shifts in a shared list, and we let nurses swap them themselves.
+Those sixty calls a month went down to nine.
+So today I want to talk about how night shifts are planned. And while I do, I'd like you to think about your own hospital. When a shift changes at the last minute, who gets the call? And were they asleep?
+--- Y
+You've worked all night. You get home, close the curtains, and finally fall asleep.
+Your phone rings.
+It's the hospital. Your shift has changed.
+I'm a nurse, and I'm here to talk about how we plan night shifts. At my hospital, we were making about sixty of those last-minute calls a month. Often to someone who was asleep, because they'd just worked the night.
+You'd think there was no plan. There was. We made it four weeks ahead.
+And in the last forty-eight hours, on average, one shift in five changed.
+One in five. Four weeks of planning, and you still heard it from the phone by your pillow.
+So we tried something that might make a few of you nervous. We put the shifts in a shared list, and let the nurses swap them themselves.
+The calls went from about sixty a month to nine.
+Nine.
+What did the nurses we kept waking up know that our plan didn't?
+
+##### t09 (customer story for the website of Loafly, which predicts how much to bake)
+--- X
+From 70 wasted loaves a day to 15
+Mirela runs a bakery with two shops in Utrecht. Until recently, she threw away about 70 loaves a day.
+She knew she was baking too much, and she had a good reason for it. When the shelves were empty at 4 pm, customers walked out. So she baked extra every day, and what didn't sell went in the bin.
+Then she got Loafly, which predicts how much to bake each day. For the first week, she ignored it. The numbers looked too low, and she knew what running out early would cost her.
+On a rainy Tuesday, she decided to give it a try and baked the amount Loafly suggested.
+At 4 pm, the hour she had always worried about, there was still bread to sell. The last of it went at 5:40 pm, twenty minutes before closing time. No customers walking out in the middle of the afternoon, and no pile of unsold loaves at the end of the day.
+Today, Mirela throws away about 15 loaves a day instead of 70. That's around 55 loaves she no longer bakes for the bin, every single day.
+--- Y
+The 70 loaves Mirela baked for the bin
+Every day, Mirela threw away about 70 loaves of bread. She was baking too much, and she was doing it on purpose.
+Mirela runs a bakery with two shops in Utrecht, and she knew what empty shelves at 4 pm looked like: customers came in, saw nothing to buy, and walked out. Baking extra kept them. The bin was the price.
+Loafly predicts how much to bake each day, and when Mirela started using it, its numbers looked too low. To her, low meant bare shelves at four o'clock. So for the whole first week, she ignored them.
+Then, on a rainy Tuesday, she baked what Loafly told her to.
+Four o'clock came, and there was still bread on the shelves. At five, there was still bread. At 5:40 the last of it sold, and Mirela was looking at the very thing she had baked all those extra loaves to avoid: an empty shop.
+Closing time was 6. She was twenty minutes from the end of the day, with nothing to throw away.
+Mirela still bins some bread. These days it's about 15 loaves a day, down from 70.
+
+##### t10 (voice-over, 45-second vertical video: why are airplane windows round?)
+--- X
+Airplane windows are round because two planes broke apart in the sky.
+1952. The de Havilland Comet is the first jet airliner. It flies higher and faster than all the others.
+Then, in 1954, one comes apart in midair. Within three months, so does another.
+Engineers put a whole Comet in a water tank. They pump the pressure up. Down. Up again. Flight after flight, without ever leaving the ground.
+It holds. It holds. It cracks.
+Now look at its windows. They're almost square. And stress piles up at sharp corners. Every flight had been pulling on the same few spots.
+Next time you get the window seat, run a finger around the edge. Try to find a sharp corner.
+--- Y
+Next time you fly, look at the window. No sharp corners. It took two disasters to learn why.
+1952. The de Havilland Comet becomes the first jet airliner. It flies higher and faster than the others.
+Then, in 1954, two Comets break apart in the air. Within three months.
+To find out why, engineers put a whole Comet in a water tank. They pump the pressure up, then down. Up, then down. Again and again.
+Until it cracks.
+The problem was the corners. Stress piles up wherever a shape turns sharply, and the Comet's windows and openings were fairly square.
+Since then, airplane windows have had round corners, so the stress has no sharp point to gather at.
+That soft curve beside your seat? Two planes fell before we learned to draw it.

@@ -1,0 +1,10 @@
+{
+  "name": "and-then-but",
+  "version": "1.0.0",
+  "description": "Gives stories, videos and campaigns a real plot: every scene, section or message leads to the next with \"but\" or \"therefore\", never \"and then\".",
+  "author": { "name": "noahmorriz", "url": "https://github.com/noahmorriz" },
+  "homepage": "https://github.com/noahmorriz/and-then-but",
+  "repository": "https://github.com/noahmorriz/and-then-but",
+  "license": "MIT",
+  "keywords": ["storytelling", "writing", "scripts", "video", "creative"]
+}

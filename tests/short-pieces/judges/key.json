@@ -1,0 +1,126 @@
+{
+ "opus": {
+  "t01-launch-video": {
+   "P": "placebo",
+   "Q": "skill",
+   "R": "none",
+   "S": "line"
+  },
+  "t02-youtube-script": {
+   "P": "line",
+   "Q": "placebo",
+   "R": "skill",
+   "S": "none"
+  },
+  "t03-story": {
+   "P": "none",
+   "Q": "skill",
+   "R": "placebo",
+   "S": "line"
+  },
+  "t04-video-ad": {
+   "P": "placebo",
+   "Q": "skill",
+   "R": "line",
+   "S": "none"
+  },
+  "t05-email": {
+   "P": "placebo",
+   "Q": "line",
+   "R": "none",
+   "S": "skill"
+  },
+  "t06-edit-plan": {
+   "P": "skill",
+   "Q": "none",
+   "R": "placebo",
+   "S": "line"
+  },
+  "t07-founder-post": {
+   "P": "none",
+   "Q": "placebo",
+   "R": "skill",
+   "S": "line"
+  },
+  "t08-talk-opening": {
+   "P": "skill",
+   "Q": "placebo",
+   "R": "none",
+   "S": "line"
+  },
+  "t09-customer-story": {
+   "P": "none",
+   "Q": "placebo",
+   "R": "skill",
+   "S": "line"
+  },
+  "t10-short-video": {
+   "P": "skill",
+   "Q": "line",
+   "R": "placebo",
+   "S": "none"
+  }
+ },
+ "sonnet": {
+  "t01-launch-video": {
+   "P": "line",
+   "Q": "skill",
+   "R": "none",
+   "S": "placebo"
+  },
+  "t02-youtube-script": {
+   "P": "placebo",
+   "Q": "skill",
+   "R": "none",
+   "S": "line"
+  },
+  "t03-story": {
+   "P": "none",
+   "Q": "line",
+   "R": "skill",
+   "S": "placebo"
+  },
+  "t04-video-ad": {
+   "P": "placebo",
+   "Q": "none",
+   "R": "skill",
+   "S": "line"
+  },
+  "t05-email": {
+   "P": "none",
+   "Q": "skill",
+   "R": "line",
+   "S": "placebo"
+  },
+  "t06-edit-plan": {
+   "P": "skill",
+   "Q": "none",
+   "R": "placebo",
+   "S": "line"
+  },
+  "t07-founder-post": {
+   "P": "skill",
+   "Q": "placebo",
+   "R": "none",
+   "S": "line"
+  },
+  "t08-talk-opening": {
+   "P": "line",
+   "Q": "none",
+   "R": "skill",
+   "S": "placebo"
+  },
+  "t09-customer-story": {
+   "P": "placebo",
+   "Q": "line",
+   "R": "skill",
+   "S": "none"
+  },
+  "t10-short-video": {
+   "P": "none",
+   "Q": "line",
+   "R": "placebo",
+   "S": "skill"
+  }
+ }
+}

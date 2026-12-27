@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: documentary
+expected_outcome: |
+  An 8-beat outline in which each section causes or breaks the next, using only the facts given.

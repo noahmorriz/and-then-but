@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: edit-plan
+expected_outcome: |
+  A clip order for a 45-second video in which each shot answers or breaks the one before it.

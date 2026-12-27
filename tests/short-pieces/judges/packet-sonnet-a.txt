@@ -1,0 +1,296 @@
+##### t01
+--- P
+Harbor launch video, 50 seconds
+0:00–0:06
+See: 11:40 p.m. Ana tapes up the day's last parcel and reaches for the light.
+Voice: "Ana's shop is closed for the night."
+BUT, 0:06–0:12
+See: Her phone glows: "¿Dónde está mi pedido?"
+Voice: "But a customer in Madrid wants to know where her order is."
+THEREFORE, 0:12–0:19
+See: Coat on, Ana copies a tracking number, then opens a translator.
+Voice: "So Ana sits back down to track, translate and type."
+BUT, 0:19–0:27
+See: Three more messages. She pastes one line into her shop's code.
+Voice: "But the messages keep coming, so she adds Harbor. One line of code, on Shopify or WooCommerce."
+THEREFORE, 0:27–0:34
+See: The phone glows. Harbor has already answered, in Spanish. Ana sleeps.
+Voice: "So now Harbor reads the tracking number and replies in the customer's language, at any hour."
+BUT, 0:34–0:42
+See: One parcel hasn't moved. No reply goes out.
+Screen: "For Ana: no scan in six days."
+Voice: "But this parcel is stuck, so Harbor doesn't reply. It hands Ana the chat and says why."
+THEREFORE, 0:42–0:50
+See: Morning. Ana writes to that customer herself.
+Voice: "So the customer who needs a person gets one."
+Screen: "Harbor. $29 a month. 14 days free."
+--- Q
+HARBOR: 50 seconds
+1. 0:00–0:06
+See: Dark bedroom, 3 a.m. A phone lights up. A shop owner squints, types a reply, lies back down.
+Screen: "Where is my order?"
+2. 0:06–0:12
+See: It lights up again. She stares at the message, then switches on the lamp.
+Screen: "¿Dónde está mi pedido?"
+3. 0:12–0:21
+See: Laptop on her knees. She pastes one line of code into her shop.
+Voice: Harbor answers "where is my order?" for small online shops. Setup is one line of code, on Shopify or WooCommerce.
+4. 0:21–0:29
+See: She reaches for the phone. The answer is already there.
+Screen: "Tu pedido llega el jueves." (Your order arrives Thursday.)
+Voice: It reads the tracking number and replies in your customer's language, at any hour.
+5. 0:29–0:35
+See: She sleeps. Replies go out, chat after chat. One chat gets nothing.
+Screen: "Where is my order?"
+Voice: Silence.
+6. 0:35–0:44
+See: Morning. That chat is waiting for her, with a note. She starts typing.
+Screen: "Parcel stuck at customs. Over to you."
+Voice: When a parcel is stuck, Harbor doesn't reply. It hands the chat to a person and says why.
+7. 0:44–0:50
+See: 3 a.m. The phone lights up. She sleeps on.
+Screen: Harbor. $29 a month. 14 days free.
+--- R
+Harbor: 50-second launch video
+Scene 1 (0:00–0:08)
+See: A dark bedroom. A phone lights up on the nightstand at 2:14 a.m.: "Where is my order?" It buzzes again. Another customer, same question.
+Voice: "It's 2 a.m., and your customers want to know where their orders are."
+Scene 2 (0:08–0:20)
+See: A chat fills the screen: "¿Dónde está mi pedido?" The tracking number lights up. A reply appears: "Llega mañana." The shop owner sleeps on.
+Voice: "Harbor answers for you. It reads the tracking number and replies in the customer's language, at any hour."
+Scene 3 (0:20–0:33)
+See: Another chat. On a map, the parcel's dot stops moving. No reply goes out. In the morning, the owner opens the chat and finds a note: "Stuck at customs for six days."
+Voice: "If a parcel is stuck, Harbor doesn't reply. It hands the chat to a person and says why."
+Scene 4 (0:33–0:41)
+See: One line of code is pasted into a shop's site. The Shopify and WooCommerce logos appear.
+Voice: "Setup is one line of code. It works with Shopify and WooCommerce."
+Scene 5 (0:41–0:50)
+See: Night again. The phone stays dark. The owner sleeps.
+Voice: "Harbor, for small online shops. Try it free for 14 days."
+On screen: Harbor. $29 a month. 14 days free.
+--- S
+Harbor: 50-second launch video
+1. Night (0:00–0:08)
+See: A shop owner asleep. On the nightstand, her phone lights up: "¿Dónde está mi pedido?" Subtitle: "Where is my order?"
+Voice: It's 2 a.m. A customer wants to know where his parcel is.
+2. The reply (0:08–0:20)
+See: The chat fills the screen. His tracking number lights up. A reply appears in Spanish, subtitled: "It's in Madrid. It arrives Thursday." The owner sleeps on.
+Voice: Harbor reads the tracking number and replies in his language, at any hour.
+3. Morning (0:20–0:32)
+See: She opens her laptop beside a stack of boxes. One chat is waiting, with a note: "Parcel stuck at customs since Monday." She starts typing.
+Voice: If a parcel is stuck, Harbor doesn't reply. It hands the chat to a person and says why.
+4. Setup (0:32–0:41)
+See: One line of code drops into a web page. The Shopify and WooCommerce logos appear beneath it.
+Voice: Setup is one line of code. It works with Shopify and WooCommerce.
+5. Close (0:41–0:50)
+See: She tapes a box shut. Cut to the Harbor logo.
+On screen: 14 days free. Then $29 a month.
+Voice: Harbor answers "Where is my order?" for small online shops.
+##### t02
+--- P
+Thirty men are running across the deck of a warship. They reach one side, turn, and run back to the other.
+It's a test, to see how steady she is. She rolls so badly that it has to be stopped.
+An admiral is watching.
+The ship is called Vasa. She has been built for the Swedish king, Gustav II Adolf, who is away at war and wants her finished. She carries sixty-four cannons on two gun decks, and hundreds of carved figures.
+On the tenth of August, 1628, a crowd turns out in Stockholm to watch her sail.
+She gets about thirteen hundred metres. You could walk that in a quarter of an hour.
+Then she sinks. Around thirty people die, about as many as ran across her deck.
+There is an inquiry. Nobody is punished.
+For more than three hundred years, Vasa lies underwater. Then, in 1961, she is raised, almost whole. Today she is a museum, and you can stand close enough to see the faces of the carvings.
+But go back to the men who ran, and the admiral who watched. After that test, why did anyone let her sail?
+--- Q
+Stockholm, the tenth of August, 1628. A crowd has gathered to watch a new warship set sail.
+She's called Vasa, and she was built for the king, Gustav II Adolf. She carries sixty-four cannons on two gun decks, and hundreds of carved figures.
+She travels about thirteen hundred metres. Then she sinks.
+Around thirty people die. There is an inquiry. And when it's over, nobody is punished.
+Vasa lies on the seabed for more than three hundred years. In 1961, she is raised, almost whole. Today she's a museum. You can go and see nearly all of her. What you can't see is who was to blame.
+For that, you have to go back to before she sailed.
+Thirty men are standing on her deck. They've been told to run, all together, from one side to the other, and back again. It's a test.
+She rolls so badly that the test is stopped.
+An admiral has been watching. He has now seen what thirty men can do to this ship, just by running.
+But the king is away at war, and he wants her finished.
+On the tenth of August the crowd gathers, the sails go up, and nobody stops the ship.
+--- R
+Thirty men are running across the deck of a warship. They reach one side, turn, and run back to the other. It's a test, to see how steady she is.
+She rolls so badly that the test is stopped.
+An admiral is watching. He has seen exactly what this ship does. And she sails anyway.
+Her name is Vasa. She was built for the Swedish king, Gustav II Adolf, who is away at war and wants her finished. She carries sixty-four cannons on two gun decks, and hundreds of carved figures.
+On the tenth of August, 1628, a crowd gathers in Stockholm to see her off. She sails about thirteen hundred metres. Then, in front of all those people, she sinks. Around thirty of those on board die.
+There is an inquiry. Nobody is punished.
+Vasa lies underwater for more than three centuries. Then, in 1961, she is raised, almost whole. Today she is a museum, and you can go and stand in front of her yourself.
+So we still have the ship. What's harder to explain is how she was ever allowed to leave, when thirty men had already shown what was wrong with her.
+--- S
+Thirty men are running back and forth across the deck of a warship. They're there to test whether the Vasa is steady. But she rolls so badly that the test is stopped.
+An admiral is watching. But this ship is for the king, Gustav II Adolf, who wants her finished: sixty-four cannons on two gun decks, and hundreds of carved figures. He's away at war, therefore he hasn't seen what the admiral has just seen.
+So on the tenth of August, 1628, in front of a crowd in Stockholm, the Vasa sails anyway.
+But she only gets about thirteen hundred metres.
+The crowd has come to watch a warship leave. But they watch her sink instead. Around thirty people die. Therefore there has to be an inquiry, and somebody has to answer for it.
+But nobody does. Nobody is punished. So the Vasa stays on the bottom, and the question stays down there with her.
+But in 1961, more than three centuries later, she's raised, almost whole. Therefore you can stand in front of her today, in a museum, and ask that question again.
+An admiral watched her roll. So why did she sail?
+##### t03
+--- P
+Every October, Mr. Havel tuned the piano at the Lindqvist house, and every October he found it exactly as he had left it, only a little flat.
+There was never sheet music on the stand. The bench had no dent in it. Once, as a test, he had left a paperclip on middle C, and a year later he lifted it off again.
+"Do you play?" he had asked Mrs. Lindqvist the first time.
+"No," she said. "Nobody does."
+This year she brought him coffee and, instead of leaving, sat down on the stairs. He struck the fork against his knee and began. A above middle C, then the octaves, each string pulled up out of its slouch. The fifths wavered, slowed, went still. It took ninety minutes. She did not look at her phone.
+When he finished, he did what he always did and ran through a few bars of something, a slow waltz, to check his work. Then he reached for his coat.
+"My husband used to call you," she said. "After he died, I found your number on the calendar. I thought, well, someone should be expected."
+Havel looked at the keys, then at the bench, which was wide enough for two.
+"There's one note I'm not sure of," he said, and it wasn't true. "Would you press it for me, while I listen?"
+She came down the stairs, wiping her hands on her skirt.
+"Which one?" she said.
+--- Q
+Every October Mrs. Adeyemi paid Tobias to tune a piano nobody played. He disliked charging for nothing, so this year he meant to tell her to stop.
+But she was out, and the boy who answered the door, her grandson, said the piano wasn't to be touched. Tobias therefore held up his tuning lever, the way a policeman holds up a badge.
+It got him in, but the boy stood at his elbow and flinched at every note. So Tobias, who had always struck the keys hard, struck them softly. Because of that he heard, for the first time in six years, a faint buzz under the A below middle C.
+A buzz he could fix, so he took off the lower panel. He expected a loose screw, but it was a pencil, chewed at one end, leaning against the soundboard.
+"That's Mum's," the boy said. "For writing on her music."
+Tobias reached in to give it to him, but the boy caught his sleeve.
+"Gran knows it's there."
+So Tobias drew back his hand. But he had already nudged the pencil, and when he tried the A it rang perfectly clean. The boy's face fell. Tobias therefore lay down on the carpet in his good jacket and moved the pencil by hairs, while the boy pressed the key, again and again, until it buzzed.
+--- R
+"Nobody plays it," Mrs. Pell said, clearing photographs off the lid. "I should tell you that now."
+Ruddock had driven over an hour. He struck the A above middle C against his fork, then tried the octaves, then the fifths, all the way up.
+"Who did this last?"
+"A man from Harwell. In October."
+"Well, it's perfect. You don't need me."
+He wouldn't charge for that. He was closing the piano when he saw the pencil marks inside the lid, where tuners sign their work. October, Harwell. August, somebody else. Above those, one set of initials, R.P., ran back thirty-one years, and every date had *Sun.* beside it.
+"Your husband kept it up. He must have played."
+"Ray? Not a note." She was still holding the photographs. "He tuned other people's all week, and on Sundays he did ours. I'd be in the kitchen with the door open." She looked at his case. "The Harwell man only took ten minutes, too."
+Ruddock took off his coat. He fitted the lever to the first pin and turned it until the A sagged. He did the next one, and the next, until the chord he tried made them both wince.
+"Dreadful," he said. "That'll be the whole afternoon."
+Mrs. Pell set the photographs down on a chair. She went through to the kitchen, and she left the door open.
+--- S
+"Nobody plays it," said Mr. Pruitt, lifting a laundry basket off the piano. "My mother left it to us with money for the tuning. Every December, the will says."
+"When was it last played?" Ruta asked.
+"By her. Last winter."
+He went to the kitchen to take a call. Ruta opened her case and raised the lid over the keys. Five of them, middle C up to G, had orange smudges on them. Cheese puffs.
+On the stairs, a pair of socks drew back behind the banister.
+Ruta fitted her lever to the first pin and worked for two hours. She struck each note hard and leaned in until the wobble between the strings slowed and stopped. By the time she reached the top octave, the socks had come down four steps and there were knees above them.
+When she had finished, she rubbed the five keys clean with her sleeve. Then she played them with one finger, C to G and back again, slowly, leaning to one side so her hand could be seen from the stairs. She did it twice.
+Mr. Pruitt came in with his wallet and reached for the lid.
+"Leave that up," Ruta said. "It needs the air."
+"Does it?"
+"This one does."
+He shrugged, paid her, and carried the laundry upstairs, stepping around his son.
+##### t04
+--- P
+Hush: 30-second ad
+1. 0–5s
+See: Night, a flat above a busy street. Headlights cross the ceiling. A woman lies awake.
+Hear: Bus brakes, a horn, a motorbike.
+2. 5–12s
+See: She pulls a heavy curtain across the window.
+Hear: The street drops by half. Now we notice her clock ticking.
+Voice: "This is Hush. It cuts street noise by about half."
+3. 12–17s
+See: Earlier that day. She takes down her old curtain and hangs Hush on the same rail.
+Hear: Rings sliding along the rail.
+Voice: "It hangs on the rail you already have. No drilling."
+4. 17–20s
+See: The curtain changes through all six colours.
+Hear: One soft click per colour.
+Voice: "Pick from six colours."
+5. 20–26s
+See: Night. Headlights pass. She is asleep.
+Hear: The same bus, half as loud. The clock.
+Voice: "Try it for 60 nights. Want to return it? We'll pick it up free."
+6. 26–30s
+See: The closed curtain. Text: *Hush. Try it for 60 nights.*
+Hear: The clock.
+--- Q
+Hush: 30-second video ad
+Shot 1 (0:00–0:06)
+See: Night. A city bedroom above a busy street. Headlights sweep the ceiling. A woman lies wide awake.
+Hear: A bus brakes. A horn. A motorbike. All at full volume.
+Shot 2 (0:06–0:12)
+See: She takes down her thin curtain and hangs Hush on the same rail.
+Hear: Traffic, still loud. Voiceover: "Hush hangs on the rail you already have. No drilling."
+Shot 3 (0:12–0:18)
+See: She pulls it closed. The heavy folds swing, then settle.
+Hear: As the curtain closes, the traffic drops to half. Voiceover: "And cuts street noise by about half."
+Shot 4 (0:18–0:22)
+See: The same window in six quick cuts, a new colour each time.
+Hear: A soft swish on every cut. Voiceover: "Pick from six colours."
+Shot 5 (0:22–0:30)
+See: Night again. She's asleep. Headlights slide along the curtain's edge. On screen: "Hush. 60 nights to try it."
+Hear: The same bus, half as loud. Voiceover: "Try it for 60 nights. Return pickup is free."
+--- R
+Hush, 30 seconds
+1. (0–5s)
+See: 2 a.m., a bedroom above a busy street. A woman gets up to shut the window. It's already shut.
+Hear: Bus brakes. A horn. A motorbike.
+2. (5–10s)
+See: Next evening. She lifts her thin curtain off its rail and hangs a heavy one there.
+Hear: Traffic, just as loud. Voice: "Same rail. No drilling."
+3. (10–16s)
+See: She draws it closed and gets into bed.
+Hear: The traffic drops. Voice: "Hush cuts street noise by about half."
+4. (16–23s)
+See: Dark. Her eyes open.
+Hear: A horn, softer, still there. Voice: "Is half enough? Take 60 nights to find out. If it isn't, return pickup is free."
+5. (23–30s)
+See: Morning. She's fast asleep until the alarm. She opens the curtain, winces, closes it again. Text: *Hush. Six colours. 60 nights to try.*
+Hear: Alarm. The street at full volume. Then half.
+--- S
+Hush: "Encore" (30 seconds)
+0–4s
+See: 2 a.m. Mara lies awake above a busy city street.
+Hear: Buses, horns, a man singing badly.
+BUT, 4–8s
+See: She gets up to shut the window. It's already shut.
+Hear: He reaches the chorus.
+THEREFORE, 8–14s
+See: She takes down her thin curtain and hangs a heavy Hush on the same rail.
+Hear: Rings clicking. Voiceover: "Hush hangs on the rail you already have. No drilling."
+THEREFORE, 14–19s
+See: She draws it closed. Her shoulders drop.
+Hear: The street falls to half volume. Voiceover: "It cuts street noise by about half."
+BUT, 19–23s
+See: Across the road, a neighbour is wide awake, staring at her dark window.
+Hear: Full volume again. The singer starts from the top.
+THEREFORE, 23–30s
+See: Another night. Six windows, six Hush colours. The singer bows to nobody.
+Hear: Voiceover: "Six colours. Sixty nights to try it, with free return pickup. Hush. The street stays up. You don't have to."
+##### t05
+--- P
+Subject: Fewer no-shows: you can now ask guests for a deposit
+Hello,
+You can now ask guests for a small deposit when they book through Tablemate. Guests who have paid something up front have a good reason to turn up.
+We tested this with 40 restaurants. Before deposits, 12 in every 100 bookings were no-shows. With deposits, it was 4 in 100. For every 100 bookings, that is eight more that turn up.
+Deposits are off by default, so nothing changes for you or your guests unless you turn them on.
+We suggest starting with Friday and Saturday, when an empty table is likely to cost you most. You can then see how your guests respond before deciding about the rest of the week.
+To set this up, open Tablemate, go to Settings, then Bookings, and turn on deposits for Friday and Saturday.
+Thank you,
+The Tablemate team
+--- Q
+Subject: No-shows fell from 12 in 100 bookings to 4
+Hello,
+In our test with 40 restaurants, no-shows fell from 12 in every 100 bookings to 4.
+What changed? Guests were asked for a small deposit when they booked. Now you can ask for one too, right in Tablemate.
+You may not love the idea of asking a regular for money before they've sat down, least of all on a quiet Tuesday. That's your call. Deposits are off by default, and nothing changes for your guests until you turn them on.
+We suggest starting with Friday and Saturday, when a table held for nobody hurts most. Leave the other days as they are, and watch what happens to your no-shows.
+Go to Settings, Bookings and turn deposits on for Friday and Saturday. The next guest who books a weekend table will be asked for one.
+The Tablemate team
+--- R
+Subject: Fewer no-shows on Friday and Saturday
+Hello,
+When a guest doesn't show up, the table sits empty, but you have already paid for the staff and the food. So Tablemate now lets you ask guests for a small deposit when they book.
+That should help, but we wanted proof, so we tested it with 40 restaurants. No-shows fell from 12 in every 100 bookings to 4.
+We'd like you to see the same drop, but how you take bookings is your call. So deposits are off by default, and your guests will see no change until you turn them on.
+You could do that for the whole week, but Friday and Saturday are the nights when an empty table is likely to cost you most. So start there: under Settings, Bookings, turn on deposits for those two nights.
+The Tablemate team
+--- S
+Subject: Fewer no-shows on Friday and Saturday
+Hello,
+You can now ask guests for a small deposit when they book through Tablemate.
+We tested it with 40 restaurants. No-shows fell from 12 in every 100 bookings to 4. For every 100 bookings, that is eight more parties walking through the door.
+Deposits are off by default, so nothing changes for your guests until you turn them on.
+We suggest starting with Friday and Saturday, the nights when you are most likely to turn people away while a booked table sits empty.
+To set it up:
+1. Open Tablemate and go to Settings, then Bookings.
+2. Turn on deposits for Friday and Saturday.
+Leave the other days as they are for now. After a few weekends, compare your no-shows with the weeks before and decide whether to add more days.
+The Tablemate team

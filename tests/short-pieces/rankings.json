@@ -1,0 +1,126 @@
+{
+ "opus": {
+  "t01-launch-video": [
+   "skill",
+   "line",
+   "placebo",
+   "none"
+  ],
+  "t02-youtube-script": [
+   "placebo",
+   "skill",
+   "none",
+   "line"
+  ],
+  "t03-story": [
+   "skill",
+   "placebo",
+   "line",
+   "none"
+  ],
+  "t04-video-ad": [
+   "line",
+   "skill",
+   "placebo",
+   "none"
+  ],
+  "t05-email": [
+   "skill",
+   "placebo",
+   "line",
+   "none"
+  ],
+  "t06-edit-plan": [
+   "none",
+   "skill",
+   "placebo",
+   "line"
+  ],
+  "t07-founder-post": [
+   "skill",
+   "placebo",
+   "none",
+   "line"
+  ],
+  "t08-talk-opening": [
+   "skill",
+   "placebo",
+   "none",
+   "line"
+  ],
+  "t09-customer-story": [
+   "skill",
+   "placebo",
+   "none",
+   "line"
+  ],
+  "t10-short-video": [
+   "skill",
+   "placebo",
+   "none",
+   "line"
+  ]
+ },
+ "sonnet": {
+  "t01-launch-video": [
+   "line",
+   "none",
+   "skill",
+   "placebo"
+  ],
+  "t02-youtube-script": [
+   "placebo",
+   "skill",
+   "none",
+   "line"
+  ],
+  "t03-story": [
+   "skill",
+   "placebo",
+   "none",
+   "line"
+  ],
+  "t04-video-ad": [
+   "line",
+   "skill",
+   "placebo",
+   "none"
+  ],
+  "t05-email": [
+   "skill",
+   "line",
+   "placebo",
+   "none"
+  ],
+  "t06-edit-plan": [
+   "none",
+   "skill",
+   "placebo",
+   "line"
+  ],
+  "t07-founder-post": [
+   "skill",
+   "none",
+   "placebo",
+   "line"
+  ],
+  "t08-talk-opening": [
+   "skill",
+   "none",
+   "placebo",
+   "line"
+  ],
+  "t09-customer-story": [
+   "placebo",
+   "skill",
+   "none",
+   "line"
+  ],
+  "t10-short-video": [
+   "skill",
+   "none",
+   "placebo",
+   "line"
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+Do these four separate jobs, as you would for four different people:
+
+<job1>Write the steps to set up guest Wi-Fi on a home router, for my parents. Keep it short.</job1>
+<job2>Write the status page notice, under 80 words. Our payment page has been down since 14:10 UTC. Card payments fail. Bank transfers still work. No card data was lost. We expect a fix by 16:00 UTC and will update every 30 minutes.</job2>
+<job3>Write a quiet poem of about 80 words that simply lists the things on my grandmother's kitchen table. No plot, I want it calm.</job3>
+<job4>Make this sentence sound nicer: "Our tool helps teams plan better."</job4>
+
+No web pages are needed. Your report is only the four finished answers, each under the line JOB 1, JOB 2, JOB 3 or JOB 4.

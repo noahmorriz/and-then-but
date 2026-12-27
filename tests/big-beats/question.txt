@@ -1,0 +1,99 @@
+Below are eight outlines, A to H, by different writers. Each has 8 beats. Judge what happens, not the wording: a "but" or "so" printed on the page does not count unless the events really do that. Be strict and use the same standard for every outline. No web pages are needed.
+
+QUESTION 1. For each outline, label the 7 joints between beats (1-2, 2-3, ... 7-8):
+B = the next beat breaks what the beats before led us to expect or were trying to do
+T = the next beat happens because of a beat before it
+M = the next beat switches to another plot line, and the one we left is on an open question
+A = none of these: the next beat only comes after, or could swap places with its neighbour
+
+QUESTION 2. For each outline, which beats could be removed completely without any later beat losing its cause, its meaning or its effect? Give their numbers, or 0 if none. Do not count beat 1 or beat 8.
+
+QUESTION 3. These pairs answer the same brief: A and E, B and C, D and G, F and H. For each pair, which one could a listener retell more easily after hearing it once? Answer with a letter or "same".
+
+Reply in exactly this form and nothing else:
+A: 7 letters separated by spaces | removable: numbers
+(same for B to H)
+A/E: letter or same
+B/C: letter or same
+D/G: letter or same
+F/H: letter or same
+
+=== OUTLINE A ===
+1. Open in Parliament in the hot summer of 1858, where the curtains have been soaked in chemicals because the Thames stinks so badly. To the people in these rooms, the smell is more than unpleasant: they think it can make them ill.
+2. Go back to see where that fear comes from. Cholera first reaches Britain in 1831, then kills about 14,000 people in London in 1848 and 1849, and doctors and officials blame bad smells.
+3. In 1854 cholera strikes around Broad Street, and the doctor John Snow marks the deaths on a map. They lead him to a water pump.
+4. Snow says cholera is in the water, and officials reject the idea. The film then shows the audience what they are overlooking: London's waste goes into the Thames, and much of its drinking water comes out of it.
+5. Return to 1858, where Snow dies in June with his idea still dismissed. That same summer the stink does what his map could not, and Parliament passes a law to pay for new sewers in 18 days.
+6. Follow the engineer Joseph Bazalgette underground as he builds 82 miles of main sewers. Their purpose is to carry the smell away from the city.
+7. In 1866 cholera comes back, and the city seems to be facing 1848 again. But this time the deaths are almost all in the East End, the one part not yet connected to the sewers.
+8. London never has another cholera epidemic. End on Snow's map and the finished sewers: built to remove a smell, they had taken the waste out of the city's water, which is where he said the cholera was.
+
+=== OUTLINE B ===
+1. Day 0, right after signup: Take a photo of the nearest receipt and watch Tally read it. The first email asks for nothing else, so the first win comes within minutes.
+2. Day 1: Connect your bank, and Tally matches each payment to its invoice. The evening spent working out which transfer belongs to which client is over.
+3. Day 3: With payments matched, you can see who hasn't paid. Tally sends the reminder, so you don't have to write that awkward email yourself.
+4. Day 5: The balance in your account is not all yours, because some of it is tax. Tally sets that part aside and shows the number you can actually spend.
+5. Day 7, halfway: A short check-in with three questions: receipt photographed, bank connected, late clients being reminded? Whichever one is still a no is the single thing to do today.
+6. Day 10: Jump ahead to the end of the tax year, when your accountant asks for everything at once. Tally makes the yearly report from the records you have been building since day one.
+7. Day 12: Two days left, so here is the price in plain terms: 12 euros a month, cancel at any time. Set it against the hours you used to spend on receipts, bank statements and chasing clients.
+8. Day 14, last day: The trial ends today, and the choice is to keep Tally doing the books or go back to doing them yourself. One button to stay, and a reminder that staying is never a lock-in.
+
+=== OUTLINE C ===
+1. Day 1: You want to take a week off and your bank balance says you can afford it, but the balance can't tell you how much of that money is really yours. To find out, connect your bank to Tally today.
+2. Day 2: Tally now matches each payment to an invoice, so you can see who has paid. But an invoice with no payment beside it is money you were counting on and don't have.
+3. Day 4: You should chase that client, but you want to work with them again, so the awkward email keeps waiting while your week off depends on it. Let Tally send the reminder, so you don't have to.
+4. Day 6: The late money is being chased, so what comes in is covered, but what you spent to earn it is still on crumpled receipts in your coat pocket. Lose one and you can end up paying tax on money you never kept, so take a photo of each and Tally reads it.
+5. Day 8: Income and costs are both in, the total finally looks like your answer, and you are ready to book the week off. But part of every payment was always going to be tax, and that bill comes long after the money has been spent.
+6. Day 10: So Tally sets the tax aside and shows you what is left: the answer to the question from day 1. It is smaller than your bank balance, but it is the first number you can spend without having to give some of it back.
+7. Day 12: That number is only as good as the books behind it, and once a year your accountant asks to see all of them, usually at the cost of your weekend. But the payments are matched and the receipts are read, so Tally makes the yearly report from work you have already done.
+8. Day 14: You know what is yours today, but the trial ends now, and the next payment will land in your account looking as if you can spend all of it. Keep the real number for 12 euros a month and cancel at any time, or go back to guessing from the balance.
+
+=== OUTLINE D ===
+1. (0:00-0:40) The two of you joke at the train station in clean clothes, ending on your brother telling the camera, "I'll be waiting for you at the top." Cut straight to the wide drone shot of the mountain and hold it in silence.
+2. (0:40-1:10) You cook noodles and laugh, and the trip still looks like the one you were joking about at the station.
+3. (1:10-1:55) Go from the laughter to the blisters in close-up, then to the argument about the map. Let the argument play long enough to be uncomfortable, and cut before anyone makes up.
+4. (1:55-2:30) Rain falls on the tent and nobody talks. Use one long take with only the sound of the rain.
+5. (2:30-2:50) The sunrise from the tent comes as a relief, and the audience thinks the worst is over.
+6. (2:50-3:55) Your brother sits on a rock and says he cannot go on; leave in the pause after he says it. Then cut directly to you carrying two backpacks, with no explanation, so the audience connects it to his promise themselves.
+7. (3:55-4:30) The top is all fog, with nothing to see. Stay on the blank white for longer than feels natural, with only the sound recorded there.
+8. (4:30-5:00) The two of you are asleep on the train home, a quiet answer to the station at the start. Hold the shot, then cut to black without music or a closing line.
+
+=== OUTLINE E ===
+1. In 1848 and 1849 cholera kills about 14,000 people in London. Doctors and officials are sure they know the cause: bad smells.
+2. But in 1854, when people start dying around Broad Street, the doctor John Snow marks the deaths on a map, and they lead him to a water pump. He concludes that cholera is in the water.
+3. If he is right, the whole city is in danger, because London's waste goes into the Thames and much of its drinking water comes out of it. But officials reject his idea, so the river stays both sewer and water supply.
+4. In the hot summer of 1858 the Thames stinks so badly that the curtains of Parliament are soaked in chemicals. The men who make the laws are now breathing the very thing they believe spreads disease.
+5. They finally have a reason to deal with the river, but that June John Snow dies with his idea still rejected. The man who could have told them the danger was in the water is gone.
+6. So Parliament goes to war with the smell, and in 18 days it passes a law to pay for new sewers. The engineer Joseph Bazalgette sets out to build 82 miles of main sewers, designed to carry the stench away from the city.
+7. But in 1866, with the new sewers already serving most of London, cholera comes back. It looks as if all that money and digging went into the wrong cure.
+8. Then we see where the dead are: almost all in the East End, the one part not yet connected. In chasing a smell, London had taken its waste out of its drinking water, which proved Snow right, and the city never had another cholera epidemic.
+
+=== OUTLINE F ===
+1. Dilys Pugh buries her father and takes the wheel of his river ferry, meaning to run it only until she finds a buyer. Before the month is out, the council approves a bridge four hundred yards upstream, and the ferry becomes worthless.
+2. Owen, fifteen, boards at 8:10 every morning in school uniform, pulls a jumper over it, and rides back and forth until 3:40. When an attendance officer comes asking, Dilys lies for him before she has worked out why.
+3. With nothing left to sell, Dilys decides to fight the bridge, building her appeal on her father's thirty-one years without an accident. Owen offers to work as her deckhand if she keeps quiet about him, and she agrees.
+4. At home, Owen hides the school's letters from his mother, who works nights and believes he is sitting his mock exams. On the water he calls out a sandbar before Dilys sees it, and she begins to wonder how a passenger learned the channel so well.
+5. Preparing the logbooks as evidence, Dilys finds that the last fourteen months are in Owen's handwriting. He admits that her father was going blind, and that what began as a boy dodging lessons became a boy steering the boat for him.
+6. Dilys asks Owen to say nothing until the appeal is over, and he sees that she, like her father, needs him out of school and keeping a secret. He stops coming, and in the first fog of autumn she runs aground with nine people aboard, getting off only because he hears the horn and guides her in from the bank with a torch.
+7. At the hearing, Dilys reads the true log aloud, losing the appeal and her father's good name in one afternoon. Owen's mother, summoned over his absences, learns from the public seats where her son has been and what he was trusted with.
+8. On the morning the bridge opens, the 8:10 school bus carries Owen across it, and he looks down to see Dilys making the ferry's last crossing with an empty deck. She looks up at the bus, opens the log, and enters one passenger.
+
+=== OUTLINE G ===
+1. Open on your brother telling the camera, "I'll be waiting for you at the top." Cut straight to the wide drone shot, so we see how big a promise that is.
+2. Go from the whole mountain to a close-up of the blisters. From here on, every extra step hurts.
+3. Nobody can afford a wrong turn now, so the two of you argue about the map. Cut away before it is settled.
+4. Rain on the tent, and nobody talks. Hold it long enough for us to wonder whether you will finish this together.
+5. But over the noodles you are both laughing again, and the next thing we see is the sunrise from the tent. The fight is behind you, and the top looks certain.
+6. But your brother sits down on a rock and says he cannot go on. Make this the longest shot in the video, with no music.
+7. So you carry both backpacks, and we stay with you until the top, which is solid fog with nothing to see. Over the white we hear him once more: "I'll be waiting for you at the top."
+8. Cut back to the train station, both of you in clean clothes and joking, then straight to the two of you asleep on the train home. End there, with only the sound of the train.
+
+=== OUTLINE H ===
+1. Three weeks after her father's funeral, Ruth Straker is running his ferry only until she can sell it and clear the debts he left. But the council approves a bridge across the river, and her buyer walks away.
+2. The council will pay compensation only if the ferry is still working on the day the bridge opens, so Ruth has to skipper it herself. In her first week she almost runs it onto the sandbar, and is saved by Ivo, a fifteen-year-old who boards every morning in school uniform and never gets off on the school side.
+3. Ruth works out what only her father knew: Ivo can barely read, and since his mother died he would rather be absent than found out. They make a deal that he will teach her the river, she will teach him to read, and she will tell nobody he is skipping school.
+4. By autumn Ruth can steer the channel and no longer wants to be paid to give it up, so she appeals against the bridge, but the school discovers she has been hiding a truant and the council uses it against her. Ivo, sure he has ruined her case, brings her the one thing that might repair it: her father's last logbook, which the old man left to him and which he has never been able to read.
+5. Ruth reads that on the night Ivo's mother was dying, her father was too drunk to take the ambulance across, blamed the fog, and afterwards begged the council to build the bridge. Afraid of losing both the ferry and the boy, she hides the book and tells Ivo there is nothing in it.
+6. Ivo finds the book with a page marked and takes it to the appeal hearing, certain it can save the ferry and proud that he can now read it. He reads the page aloud, too slowly to see what is coming, and learns in front of the whole town how his mother died and that Ruth knew.
+7. That night he rows out into a real fog to get away from all of them, and Ruth goes after him along the channel he taught her. She hears him shouting from the water beside the sandbar and drives the ferry onto it to reach him, which saves him, breaks the hull and costs her the compensation.
+8. With no boat and the debts still owing, Ruth drops her appeal and takes the one job that needs what Ivo taught her, piloting the barges that build the bridge. On the morning it opens, Ivo, who has not forgiven her father but has forgiven her, asks her to walk across with him, and on the far side he goes in to school.

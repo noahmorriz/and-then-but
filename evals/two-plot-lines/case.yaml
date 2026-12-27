@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: two-plot-lines
+expected_outcome: |
+  An 8-beat outline in which the two plot lines cause trouble for each other.

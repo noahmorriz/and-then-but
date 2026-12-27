@@ -1,0 +1,40 @@
+
+== opus
+t01-launch-video   skill > line > placebo > none
+t02-youtube-script placebo > skill > none > line
+t03-story          skill > placebo > line > none
+t04-video-ad       line > skill > placebo > none
+t05-email          skill > placebo > line > none
+t06-edit-plan      none > skill > placebo > line
+t07-founder-post   skill > placebo > none > line
+t08-talk-opening   skill > placebo > none > line
+t09-customer-story skill > placebo > none > line
+t10-short-video    skill > placebo > none > line
+mean rank   {'skill': 1.3, 'placebo': 2.2, 'line': 3.3, 'none': 3.2}
+first place {'skill': 7, 'placebo': 1, 'line': 1, 'none': 1}
+skill beats placebo 9/10  p=0.0215  lost on ['t02']
+skill beats line    9/10  p=0.0215  lost on ['t04']
+skill beats none    9/10  p=0.0215  lost on ['t06']
+none beats line 6 / 10 p=0.7539
+placebo beats none 9 / 10 p=0.0215
+
+== sonnet
+t01-launch-video   line > none > skill > placebo
+t02-youtube-script placebo > skill > none > line
+t03-story          skill > placebo > none > line
+t04-video-ad       line > skill > placebo > none
+t05-email          skill > line > placebo > none
+t06-edit-plan      none > skill > placebo > line
+t07-founder-post   skill > none > placebo > line
+t08-talk-opening   skill > none > placebo > line
+t09-customer-story placebo > skill > none > line
+t10-short-video    skill > none > placebo > line
+mean rank   {'skill': 1.6, 'placebo': 2.6, 'line': 3.2, 'none': 2.6}
+first place {'skill': 5, 'placebo': 2, 'line': 2, 'none': 1}
+skill beats placebo 8/10  p=0.1094  lost on ['t02', 't09']
+skill beats line    8/10  p=0.1094  lost on ['t01', 't04']
+skill beats none    8/10  p=0.1094  lost on ['t01', 't06']
+none beats line 7 / 10 p=0.3438
+placebo beats none 5 / 10 p=1.0000
+
+judges agree on pairs:  51 / 60

@@ -1,0 +1,42 @@
+{
+ "t01": {
+  "X": "none",
+  "Y": "skill"
+ },
+ "t02": {
+  "X": "skill",
+  "Y": "none"
+ },
+ "t03": {
+  "X": "skill",
+  "Y": "none"
+ },
+ "t04": {
+  "X": "skill",
+  "Y": "none"
+ },
+ "t05": {
+  "X": "skill",
+  "Y": "none"
+ },
+ "t06": {
+  "X": "skill",
+  "Y": "none"
+ },
+ "t07": {
+  "X": "skill",
+  "Y": "none"
+ },
+ "t08": {
+  "X": "none",
+  "Y": "skill"
+ },
+ "t09": {
+  "X": "none",
+  "Y": "skill"
+ },
+ "t10": {
+  "X": "skill",
+  "Y": "none"
+ }
+}

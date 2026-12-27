@@ -1,0 +1,208 @@
+##### t06
+--- P
+| Time | Clip | Text on screen | Cut and sound |
+| 0:00–0:03 | 12. Photo, 1987 | 1987 | Silent |
+| 0:03–0:07 | 1. Shutter going up | Today | Frame it to match the photo; the rattle breaks the silence |
+| 0:07–0:11 | 7. Order page on phone | A new bike is one tap away. | Hard cut, rattle stops dead |
+| 0:11–0:17 | 8. Empty shop, clock | none | Ticking only; let it feel too long |
+| 0:17–0:22 | 4. Boy on stool | none | Ticking continues |
+| 0:22–0:26 | 5. Bent wheel | none | Ticking stops |
+| 0:26–0:34 | 2. Hands truing a wheel | none | Match the wheel's position; spokes and tools only |
+| 0:34–0:38 | 9. Boy riding away | none | Cut from wheel to wheel; music starts here |
+| 0:38–0:41 | 6. Father laughing | none | Music continues |
+| 0:41–0:45 | 11. Light off | Open tomorrow. | Music ends on the switch; text appears on the black |
+Left out
+- 3, keys and bells: a lovely shot, but it would stall the story anywhere you put it.
+- 10, price list: in three seconds, nobody can tell whether the prices went up or down.
+Check: use the last line only if it's true. If not, end on black with the shop's name.
+--- Q
+| Time | Clip | Length | Text on screen |
+| 0:00 | 1. Shutter going up | 4s | |
+| 0:04 | 12. Shop photo | 3s | 1987 |
+| 0:07 | 5. Bent wheel | 3s | |
+| 0:10 | 4. Boy on the stool | 5s | |
+| 0:15 | 7. Order page on phone | 3s | You could buy a new one. |
+| 0:18 | 2. Hands truing the wheel | 9s | Or you could ask my father. |
+| 0:27 | 6. Father laughing | 3s | |
+| 0:30 | 9. Boy riding away | 6s | |
+| 0:36 | 8. Empty shop, clock | 4s | |
+| 0:40 | 11. Light off | 5s | Open tomorrow. |
+Text: Bring up "Or you could ask my father" one second into clip 2 and clear it by the fourth, so the last five seconds are only his hands. "Open tomorrow" appears on the black after the light goes out. If the shop is closing for good, end on the black with no text.
+Sound: Use the shop's own sound if you have it: shutter, spokes, the clock, the light switch. Drop everything to silence under the phone.
+Left out: Clips 3 and 10. Both are good shots, but the video follows one wheel through one day, and they pause it. If you want one back, put the price list after the laugh for 3 seconds and trim clip 2 to 6.
+--- R
+Edit plan, 45 seconds
+| Time | Clip | Length | Text on screen |
+| 0:00 | 1. Shutter going up | 4s | None |
+| 0:04 | 4. Boy on the stool, looking at the floor | 5s | None |
+| 0:09 | 5. Bent wheel on the workbench | 4s | None |
+| 0:13 | 7. New bike order page on the phone | 4s | None |
+| 0:17 | 2. Your father's hands truing a wheel | 8s | None |
+| 0:25 | 6. Your father laughing | 4s | None |
+| 0:29 | 9. Boy riding away | 7s | None |
+| 0:36 | 11. Your father turning off the light | 5s | None |
+| 0:41 | 12. Photo of the shop | 4s | 1987 |
+Cutting notes
+- Use straight cuts throughout.
+- Let the hands run as one unbroken shot. It is the longest in the film.
+- Hold on the street until the boy is small in the frame.
+- Cut to the photo just after the light goes out. Keep "1987" small, in a bottom corner, for the full four seconds.
+Left out: 3 (keys and bells), 8 (empty shop and clock) and 10 (price list). The film follows one boy and one wheel, and these step away from him. If you want one back, use 3: two seconds after the shutter, taken from the ride.
+--- S
+| Time | Length | Clip | Link | On-screen text |
+| 0:00 | 4s | 12. 1987 photo | My father has a shop. | "1987" |
+| 0:04 | 3s | 7. Order page | But a new bike is one tap away. | "Now" |
+| 0:07 | 5s | 8. Empty shop, clock | Therefore nobody comes. | |
+| 0:12 | 4s | 10. Price list | Therefore he crosses out his prices. | |
+| 0:16 | 3s | 5. Bent wheel | But something breaks. | |
+| 0:19 | 5s | 4. Boy on stool | Therefore a boy has to wait. | |
+| 0:24 | 8s | 2. Hands truing wheel | But my father can fix it. | |
+| 0:32 | 4s | 9. Boy rides away | Therefore the boy rides home. | |
+| 0:36 | 3s | 6. Father laughing | Therefore he laughs. | |
+| 0:39 | 3s | 11. Light off | But the day ends. | |
+| 0:42 | 3s | 1. Shutter going up | But he comes back. | "Still open." |
+Cut: clip 3, the keys and bells. It's a lovely shot, but it only fits as an "and then".
+Sound: use the clock ticking under clips 8 and 10, and stop it dead on the bent wheel. Let the spinning wheel carry clip 2. End on the shutter's rattle.
+The link lines are for you, not the screen.
+##### t07
+--- P
+In March, our biggest customer left. They were 31 percent of our revenue.
+I run a 9-person company that makes scheduling software for vets. There is no hiding a hole that size in a team of nine.
+I asked them why.
+They said our software was fine. Nobody on their team ever opened it, that was all. They used a whiteboard.
+You can fix a bug. You can build a missing feature. There is no support ticket for "it's fine, we just never open it."
+So I drove there and watched for a day.
+The receptionist's hands were always wet or holding an animal.
+Our software really was fine, for someone with two dry, free hands. I watched all day and never saw that person.
+We built a version you talk to.
+In September, they came back.
+--- Q
+In March our biggest customer left. They were 31 percent of our revenue.
+I run a 9-person company that makes scheduling software for vets. At our size, there is no hiding from a number like that.
+I asked them why. They said the software was fine, but nobody on their team ever opened it. They used a whiteboard.
+So I drove there and watched for a day.
+The receptionist's hands were always wet or holding an animal.
+You can't click through a calendar with wet hands, or with a cat under one arm. Our software needed a free hand, and the front desk didn't have one.
+They had told me nobody opened it. It took a day in the room to see why.
+So we built a version you talk to.
+They came back in September.
+If a customer says your product is fine, ask who actually opens it. Then go and watch them work.
+--- R
+In March, our biggest customer left. They were 31 percent of our revenue.
+I run a 9-person company that makes scheduling software for vets. When a customer that size goes, everyone feels it.
+I asked them why. They said our software was fine, but nobody on their team ever opened it. They used a whiteboard.
+There's no bug to fix in an answer like that, so I drove there and watched for a day.
+The receptionist's hands were always wet or holding an animal. We had built software for someone with two dry, free hands, and the person at that front desk almost never had them.
+So we built a version you talk to.
+They came back in September.
+"Nobody opens it" told me what was happening. A day at the front desk told me why. If a customer says your product is fine and leaves anyway, go and watch them work.
+--- S
+In March our biggest customer left. They were 31 percent of our revenue, and I run a 9-person company, so I had to know why.
+When I asked, they said our software was fine, but nobody on their team ever opened it. They used a whiteboard.
+We make scheduling software for vets, but this vet team preferred a whiteboard. "Fine" didn't explain that, so I drove there and watched for a day.
+The receptionist's hands were always wet or holding an animal. Our software needed someone to type, but those hands were never free to do it.
+A nicer screen would have gone unopened too. Therefore we built a version you talk to.
+So in September, they came back.
+They'd told me the truth in the first place: the software was fine. But it took a day at their front desk for me to see why fine was no use to them.
+##### t08
+--- P
+I'm a nurse, and at our hospital the night shifts were planned four weeks ahead. Four weeks sounds like plenty of notice.
+But on average, one shift in five changed in the last 48 hours. Therefore, somebody had to pick up the phone and tell the nurse.
+But that nurse had often just come off a night shift. Therefore, when the phone rang, she was asleep. Picture it. You've worked all night, you've finally dropped off, and a call wakes you to say your next shift has moved.
+We could have kept making those calls. But the nurses knew better than any plan which nights they could work. Therefore, we let them swap shifts themselves, in a shared list.
+Therefore, the last-minute calls fell. From about sixty a month, to nine.
+But nine is not zero. Therefore, I want to talk to you today about how we plan night shifts, and about who gets to do the planning.
+--- Q
+You've worked all night. You get home, you close the curtains, you fall asleep. And then the phone rings. It's the hospital. Your shift tomorrow has changed.
+I'm a nurse. At our hospital, that's how we found out: by phone, and often in the middle of our sleep.
+We did have a plan. It was made four weeks ahead. But on average, one in five shifts changed in the last forty-eight hours. One in five. We were getting about sixty last-minute calls a month.
+Then we put the shifts in a shared list, and we let nurses swap them themselves.
+Those sixty calls a month went down to nine.
+So today I want to talk about how night shifts are planned. And while I do, I'd like you to think about your own hospital. When a shift changes at the last minute, who gets the call? And were they asleep?
+--- R
+You've worked all night. You get home, close the curtains, and finally fall asleep.
+Your phone rings.
+It's the hospital. Your shift has changed.
+I'm a nurse, and I'm here to talk about how we plan night shifts. At my hospital, we were making about sixty of those last-minute calls a month. Often to someone who was asleep, because they'd just worked the night.
+You'd think there was no plan. There was. We made it four weeks ahead.
+And in the last forty-eight hours, on average, one shift in five changed.
+One in five. Four weeks of planning, and you still heard it from the phone by your pillow.
+So we tried something that might make a few of you nervous. We put the shifts in a shared list, and let the nurses swap them themselves.
+The calls went from about sixty a month to nine.
+Nine.
+What did the nurses we kept waking up know that our plan didn't?
+--- S
+You've worked all night. You get home, close the curtains and fall asleep. Then the phone rings. It's the hospital. Your next shift has changed.
+I'm a nurse, and at our hospital that's how we used to find out. By phone, often while we were asleep after a night shift.
+There was a plan. It was made four weeks ahead. But on average, one shift in five changed in the last forty-eight hours.
+Count five people along your row. If each of you is a shift, one of you is about to change.
+For us, that meant about sixty last-minute calls a month.
+Now it's nine.
+What did we do? We let nurses swap shifts themselves, in a shared list.
+Today I want to talk about how night shifts are planned. And while I do, think about your own hospital. When a shift changes tonight, who gets woken up?
+##### t09
+--- P
+Sold out at 5:40 on a rainy Tuesday
+Mirela used to throw away about 70 loaves a day.
+She runs a bakery with two shops in Utrecht, and she was baking extra on purpose. When the shelves were empty at 4 pm, customers walked out. So she baked enough to keep them full, and at the end of the day the leftovers were thrown away.
+Then she started using Loafly, which predicts how much to bake each day. For the first week, she ignored it. The numbers looked too low, and she knew what running out of bread at 4 would cost her. She went on baking extra.
+On a rainy Tuesday, she tried it. She baked the amount Loafly gave her, and no more.
+Four o'clock came, and there was still bread to sell. At five, there was still some left. The last of it went at 5:40 pm, twenty minutes before closing time.
+Now Mirela throws away about 15 loaves a day instead of 70. That is around 55 loaves a day she no longer bakes just to keep the shelves looking full.
+--- Q
+The rainy Tuesday Mirela trusted the number
+Mirela runs a bakery with two shops in Utrecht. When her shelves were empty at 4 pm, customers walked out, so she baked extra every day. But much of that extra never sold, and therefore she threw away about 70 loaves a day.
+That was a lot of bread to bake for the bin, so she turned to Loafly, which predicts how much to bake each day. But its numbers looked too low. Mirela had seen what empty shelves did, so for the first week she ignored Loafly and kept baking extra.
+But baking the old way could only bring the old waste. Therefore, on a rainy Tuesday, she baked the amount Loafly gave her.
+It was less than she was used to, so the shelves could easily have been bare by 4 pm. But at 4 pm there was still bread to sell, so the last loaf didn't go until 5:40, twenty minutes before closing.
+Therefore Mirela stopped baking extra just in case. She still has some bread left over, but now it's about 15 loaves a day instead of 70.
+--- R
+The 70 loaves Mirela baked for the bin
+Every day, Mirela threw away about 70 loaves of bread. She was baking too much, and she was doing it on purpose.
+Mirela runs a bakery with two shops in Utrecht, and she knew what empty shelves at 4 pm looked like: customers came in, saw nothing to buy, and walked out. Baking extra kept them. The bin was the price.
+Loafly predicts how much to bake each day, and when Mirela started using it, its numbers looked too low. To her, low meant bare shelves at four o'clock. So for the whole first week, she ignored them.
+Then, on a rainy Tuesday, she baked what Loafly told her to.
+Four o'clock came, and there was still bread on the shelves. At five, there was still bread. At 5:40 the last of it sold, and Mirela was looking at the very thing she had baked all those extra loaves to avoid: an empty shop.
+Closing time was 6. She was twenty minutes from the end of the day, with nothing to throw away.
+Mirela still bins some bread. These days it's about 15 loaves a day, down from 70.
+--- S
+From 70 wasted loaves a day to 15
+Mirela runs a bakery with two shops in Utrecht. Until recently, she threw away about 70 loaves a day.
+She knew she was baking too much, and she had a good reason for it. When the shelves were empty at 4 pm, customers walked out. So she baked extra every day, and what didn't sell went in the bin.
+Then she got Loafly, which predicts how much to bake each day. For the first week, she ignored it. The numbers looked too low, and she knew what running out early would cost her.
+On a rainy Tuesday, she decided to give it a try and baked the amount Loafly suggested.
+At 4 pm, the hour she had always worried about, there was still bread to sell. The last of it went at 5:40 pm, twenty minutes before closing time. No customers walking out in the middle of the afternoon, and no pile of unsold loaves at the end of the day.
+Today, Mirela throws away about 15 loaves a day instead of 70. That's around 55 loaves she no longer bakes for the bin, every single day.
+##### t10
+--- P
+Next time you fly, look at the window. No sharp corners. It took two disasters to learn why.
+1952. The de Havilland Comet becomes the first jet airliner. It flies higher and faster than the others.
+Then, in 1954, two Comets break apart in the air. Within three months.
+To find out why, engineers put a whole Comet in a water tank. They pump the pressure up, then down. Up, then down. Again and again.
+Until it cracks.
+The problem was the corners. Stress piles up wherever a shape turns sharply, and the Comet's windows and openings were fairly square.
+Since then, airplane windows have had round corners, so the stress has no sharp point to gather at.
+That soft curve beside your seat? Two planes fell before we learned to draw it.
+--- Q
+Your airplane window is round because square ones helped tear planes apart.
+In 1952, the de Havilland Comet became the first jet airliner, so it flew higher and faster than the others. But in 1954, two Comets broke apart in the air, within three months.
+Therefore, engineers put a whole Comet in a water tank and pumped the pressure up and down. At first, it held. But they kept pumping, again and again, until it cracked.
+Why? Stress piles up at sharp corners. But the Comet's windows and openings were fairly square. Therefore, every flight strained the same weak spots.
+So the sharp corners had to go.
+Therefore, next time you get the window seat, look for a sharp one. You'll look all flight, but you won't find it.
+--- R
+Next time you fly, look for a sharp corner on your window. You won't find one.
+In 1952, the de Havilland Comet became the first jet airliner. It flew higher and faster than the others.
+Then, in 1954, two Comets broke apart in the air within three months.
+To find out why, engineers put a whole Comet in a tank of water. They pumped the pressure up, then down. Up, then down. Again and again, until it cracked.
+Stress piles up at sharp corners. And the Comet's windows and openings were fairly square.
+Round off the corner, and the stress spreads out around the curve.
+Airplane windows have had round corners ever since. The one beside your seat got its shape from a plane in a water tank.
+--- S
+Airplane windows are round because two planes broke apart in the sky.
+1952. The de Havilland Comet is the first jet airliner. It flies higher and faster than all the others.
+Then, in 1954, one comes apart in midair. Within three months, so does another.
+Engineers put a whole Comet in a water tank. They pump the pressure up. Down. Up again. Flight after flight, without ever leaving the ground.
+It holds. It holds. It cracks.
+Now look at its windows. They're almost square. And stress piles up at sharp corners. Every flight had been pulling on the same few spots.
+Next time you get the window seat, run a finger around the edge. Try to find a sharp corner.

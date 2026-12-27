@@ -1,0 +1,12 @@
+A: M B B M T B T | removable: 0
+B: A T A A A A A | removable: 4, 5, 6
+C: T T A B T A B | removable: 7
+D: A B T A B B A | removable: 2
+E: B B T A T B B | removable: 5
+F: M T M B T B T | removable: 0
+G: A T T B B T A | removable: 0
+H: T T T B B T T | removable: 0
+A/E: E
+B/C: C
+D/G: G
+F/H: H

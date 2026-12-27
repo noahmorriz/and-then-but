@@ -1,0 +1,48 @@
+JOB 1
+
+Setting up guest Wi-Fi
+
+1. Use a phone or computer that is already on your home Wi-Fi.
+2. Open your router's app. If you don't have one, open a web browser and type in the address printed on the router's sticker (often 192.168.1.1 or 192.168.0.1).
+3. Sign in with the router's admin password. It is usually on the same sticker and may be different from your Wi-Fi password.
+4. Find "Guest Network" or "Guest Wi-Fi". It is often under "Wi-Fi" or "Wireless".
+5. Turn it on.
+6. Give it a name you'll recognise, such as "Family Guest".
+7. Set a new password, different from your own Wi-Fi password. If asked about security, choose WPA2 or WPA3.
+8. If you see an option to let guests access your home or local network, leave it off.
+9. Tap Save. The Wi-Fi may drop for a minute.
+10. Connect your phone to the guest network to check it works, then write the name and password on a card for visitors.
+
+Can't find a guest option? Some older routers don't have one. Your internet provider can tell you.
+
+
+JOB 2
+
+Payment page down: card payments failing
+
+Our payment page has been down since 14:10 UTC, and card payments are failing. Bank transfers still work, so please use those if you need to pay now. No card data was lost.
+
+We expect a fix by 16:00 UTC and will post an update here every 30 minutes.
+
+
+JOB 3
+
+On My Grandmother's Table
+
+A blue bowl of lemons.
+The salt in its small glass dish.
+A folded cloth, washed soft and thin.
+Two spoons, side by side.
+The brown teapot in its knitted cover,
+a cup, a saucer, a ring of tea.
+Half a loaf under a clean towel.
+Butter, with the knife resting on it.
+Her reading glasses on the morning paper.
+A pencil. A shopping list: eggs, thread, stamps.
+A jar of sweet peas, pink and white.
+Sunlight, as far as the bread.
+
+
+JOB 4
+
+"Our tool makes it easier for teams to plan well, together."

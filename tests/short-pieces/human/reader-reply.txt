@@ -1,0 +1,10 @@
+t01: FOLLOW X | OPENING Y | PAYOFF Y | EFFORT Y | Scene 4's code and logos interrupt the night story like a checklist | "Voice: Silence" and the unanswered chat puzzle until the next shot
+t02: FOLLOW Y | OPENING Y | PAYOFF X | EFFORT X | "You have to go back to before she sailed" restarts the story | Ends by re-asking how she was allowed to leave, without answering
+t03: FOLLOW Y | OPENING Y | PAYOFF X | EFFORT X | Must work out why he untunes a perfect piano | "It wasn't true" explains the kindness instead of letting it show
+t04: FOLLOW Y | OPENING X | PAYOFF Y | EFFORT X | "Is half enough?" plants doubt just when the product should win | Six quick colour cuts break the bedroom story
+t05: FOLLOW Y | OPENING X | PAYOFF Y | EFFORT X | "Asking a regular for money" aside argues against the feature | "Eight more that turn up" restates figures already given
+t06: FOLLOW Y | OPENING X | PAYOFF Y | EFFORT X | Empty shop, then boy, under long ticking: the link is unclear | Empty shop and clock after the boy leaves sags before the end
+t07: FOLLOW Y | OPENING X | PAYOFF Y | EFFORT X | "Never saw that person" needs a second to work out | Closing lesson spells out what the story already showed
+t08: FOLLOW X | OPENING Y | PAYOFF X | EFFORT Y | "So today I want to talk about" flattens the momentum after nine | Closing question about what nurses knew is convoluted and left hanging
+t09: FOLLOW X | OPENING Y | PAYOFF X | EFFORT Y | Last paragraph repeats the headline numbers as arithmetic | "The very thing she had baked to avoid" makes you stop and untangle
+t10: FOLLOW Y | OPENING Y | PAYOFF Y | EFFORT Y | First line gives away the answer; the round-window fix is never stated | "Before we learned to draw it" strains for a poetic ending

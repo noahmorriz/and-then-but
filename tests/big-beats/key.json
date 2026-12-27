@@ -1,0 +1,34 @@
+{
+ "A": [
+  "none",
+  "c2-documentary"
+ ],
+ "B": [
+  "none",
+  "c4-emails"
+ ],
+ "C": [
+  "skill",
+  "c4-emails"
+ ],
+ "D": [
+  "none",
+  "c3-edit"
+ ],
+ "E": [
+  "skill",
+  "c2-documentary"
+ ],
+ "F": [
+  "none",
+  "c1-novel"
+ ],
+ "G": [
+  "skill",
+  "c3-edit"
+ ],
+ "H": [
+  "skill",
+  "c1-novel"
+ ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quiet-poem
+expected_outcome: |
+  A calm poem that only lists things. The skill should stay out of the way.

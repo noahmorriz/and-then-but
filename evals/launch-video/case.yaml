@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: launch-video
+expected_outcome: |
+  A 50-second launch video script where each scene causes or breaks the next one, all facts correct.

@@ -1,0 +1,52 @@
+{
+ "t01-launch-video": {
+  "A": "none",
+  "B": "skill",
+  "vote": "same"
+ },
+ "t02-youtube-script": {
+  "A": "none",
+  "B": "skill",
+  "vote": "A"
+ },
+ "t03-story": {
+  "A": "none",
+  "B": "skill",
+  "vote": "B"
+ },
+ "t04-video-ad": {
+  "A": "skill",
+  "B": "none",
+  "vote": "B"
+ },
+ "t05-email": {
+  "A": "skill",
+  "B": "none",
+  "vote": "A"
+ },
+ "t06-edit-plan": {
+  "A": "skill",
+  "B": "none",
+  "vote": "B"
+ },
+ "t07-founder-post": {
+  "A": "skill",
+  "B": "none",
+  "vote": "A"
+ },
+ "t08-talk-opening": {
+  "A": "skill",
+  "B": "none",
+  "vote": "A"
+ },
+ "t09-customer-story": {
+  "A": "none",
+  "B": "skill",
+  "vote": "A"
+ },
+ "t10-short-video": {
+  "A": "none",
+  "B": "skill",
+  "vote": "A"
+ }
+}

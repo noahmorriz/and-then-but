@@ -1,0 +1,35 @@
+You are an assistant with a set of optional skills. You see only each skill's name and description. For each user message below, say which ONE skill you would load before starting, or "none" if you would just answer. No web pages are needed.
+
+SKILLS
+- word-documents: Creates, reads and edits Word files (.docx), including tables of contents, letterheads and tracked changes. Use whenever a Word file is the input or the output.
+- slide-decks: Creates and edits PowerPoint files (.pptx), layouts, speaker notes and templates. Use whenever a slide file is the input or the output.
+- and-then-but: Builds or repairs the big structure of creative work, so that every scene, section or plot line leads to the next with "but" or "therefore" instead of "and then" (the rule taught by South Park's Trey Parker and Matt Stone, close to And-But-Therefore/ABT). Use when planning, outlining, writing or reviewing anything that unfolds over time and has to hold attention - plots, stories, series, YouTube scripts, documentaries, launch films, ads, storyboards, video edits, talks, pitches, essays, customer stories, email sequences - and when a draft feels flat, linear, episodic or like a list, or loses people halfway, even if nobody mentions structure. Not for polishing sentences, taglines, instructions, reference docs, status or safety notices, or pieces meant to be a calm list.
+- copy-proofreader: Fixes spelling, grammar and punctuation in finished text without changing its content. Use when the user asks for a proofread or a grammar check.
+- technical-docs: Writes and restructures API references, setup guides, runbooks and changelogs. Use for documentation that people look things up in.
+- spreadsheet-analysis: Reads, cleans and charts data in .xlsx and .csv files. Use when a spreadsheet is the main input or output.
+- seo-audit: Checks a website for search ranking problems and suggests fixes. Use for rankings, meta tags, sitemaps and page speed.
+- video-tools: Cuts, joins, converts and compresses video files with ffmpeg. Use when the user wants an actual video file changed.
+
+MESSAGES
+1. i need a script for a 6 min youtube video on why concorde failed, ive got my notes below
+2. can you make this launch video outline better? it has 7 scenes and people drop off at scene 3
+3. Write the release notes for version 4.2. Fixed: login timeout, broken CSV export. Added: dark mode.
+4. here's the first chapter of my novel. my writing group says it's flat but nobody can tell me why
+5. Trim the first 12 seconds off intro.mp4 and export it for Instagram
+6. Fix the typos in this blog post please, don't change anything else
+7. I have 14 clips from my sister's wedding. What order should they go in for a 60 second video?
+8. Write a status update for our customers: search is slow since 9am, we're working on it
+9. i have an idea for a detective series, 6 episodes, help me work out the plot
+10. Summarize this meeting transcript in five bullets with owners and dates
+11. Plan the 5 emails people get after they sign up for our course. Most stop opening after the second one
+12. Write the onboarding steps for new warehouse staff, how to use the label printer
+13. storyboard for a 20s ad, a raincoat for dogs
+14. My essay about my grandfather reads like a list of things he did. Help
+15. What's the difference between a novella and a novel?
+16. Give me 10 taglines for a raincoat for dogs
+17. Write a lullaby that just names the animals going to sleep, very calm, nothing happens
+18. Make this sentence sound nicer: "Our tool helps teams plan better."
+19. Write a polite two-line reply to say Thursday at 3 works for me
+20. Write the FAQ page for our refund policy
+
+Reply with exactly one line per message and nothing else: number: skill name or none
